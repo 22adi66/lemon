@@ -1,0 +1,21 @@
+{
+  "name": "Lemontea Emergency Response",
+  "short_name": "Lemontea",
+  "description": "Real-time emergency response network connecting Citizens, Ambulance Fleets, and Hospital ERs.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1411",
+  "theme_color": "#F6E04B",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
